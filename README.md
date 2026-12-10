@@ -2,7 +2,9 @@
 
 The most dangerous real estate in football is Zone 14 — the central area just outside the box — and the half-spaces beside it. This project maps how two national teams use those zones: every successful pass starting inside Zone 14 or a half-space, drawn as arrows on a vertical pitch, with zone-entry counts per team.
 
-The notebook renders two side-by-side pitch maps (passes into, and passes from, the danger zones) — see the executed outputs in `Zone14_HalfSpace_Analysis.ipynb`.
+![Passes into the danger zone](figure_1.png)
+
+![Passes from the danger zone](figure_2.png)
 
 ## Match & data
 
